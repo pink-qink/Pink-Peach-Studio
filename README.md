@@ -37,6 +37,45 @@
 
 Гайд по студии — в окне «Заметка» внутри неё. **F11** — весь экран.
 
+Картинки сохраняются в **`ComfyUI\output`** (кнопка 📁 на картинке открывает эту папку). Поменять папку: «Все настройки» → Compare & Save → `custom_path`.
+
 > ⚠ Кнопку 🎵 «Музыка и голос» не включай: она для нодпаков Qwen3-TTS и YuE2, без них не работает.
 
 Если ComfyUI не запустился, причина будет в логе на экране запуска (кнопка «Скопировать»).
+
+---
+
+## English
+
+A simple shell over [ComfyUI](https://github.com/comfyanonymous/ComfyUI) for image generation with **Krea 2**. On the surface — a prompt, a few key knobs and a big image. Underneath — every node setting, when you need it.
+
+The app starts ComfyUI by itself, opens the studio in its own window and closes ComfyUI when you close the window. No node graph in sight.
+
+## Features
+- **Three layers:** prompt and ▶ → “Basics” (model, size, seed, variations, LoRAs and any knobs you pin yourself) → “All settings” (every knob of every node).
+- **LoRAs** with a per-LoRA layer curve: composition, face, details — separately.
+- **Fan:** one parameter at several values, a labeled sheet of images.
+- **Caption:** Qwen writes a prompt from an image or expands an idea.
+- **Styles:** a moodboard catalog glued to the prompt.
+- Image strip, full-screen viewer with slideshow, before/after post-processing compare.
+- Scenes (settings snapshots in files), 41 themes, a done sound, custom hotkeys.
+- Russian and English interface.
+- Model check: the studio tells you which file is missing, where to put it and where to get it.
+
+## Requirements
+- **Windows** and an **NVIDIA** GPU.
+- **ComfyUI** — the Windows portable build: [ComfyUI releases](https://github.com/comfyanonymous/ComfyUI/releases). Unpack it and run its `run_nvidia_gpu.bat` once so it finishes setting itself up.
+- **Models:** see the table above (Krea 2 model → `diffusion_models`, Qwen3-VL encoder → `text_encoders`, Sharp VAE → `vae`). Another Krea 2 model works too — pick it in “Basics”.
+
+## Getting started
+1. Download the zip from [Releases](../../releases) and unpack it anywhere (not into Program Files). Keep the `nodes` folder next to the exe.
+2. Run `Pink Peach Studio.exe`. It finds ComfyUI by itself or asks for the folder.
+3. Windows may say “Windows protected your PC”: the exe has no paid code signature. Click **More info → Run anyway**.
+
+The studio guide is in its “Note” window. **F11** — full screen.
+
+Images are saved to **`ComfyUI\output`** (the 📁 button on an image opens it). To change the folder: “All settings” → Compare & Save → `custom_path`.
+
+> ⚠ Don't turn on the 🎵 “Music and voice” button: it's for the Qwen3-TTS and YuE2 node packs and doesn't work without them.
+
+If ComfyUI doesn't start, the reason is in the log on the start screen (the “Copy” button).
