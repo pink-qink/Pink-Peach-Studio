@@ -11,6 +11,7 @@
 - **LoRA** с графиком слоёв у каждой: композиция, лицо, детали — отдельно.
 - **Веер:** один параметр в нескольких значениях, лист картинок с подписями.
 - **Caption:** Qwen пишет промпт по картинке или разворачивает идею.
+- **Сценарист:** короткие строки про персонажа (или двоих), свет и камеру — Qwen пишет из них большой промпт сцены, пустое придумывает сам.
 - **Стили:** каталог мудбордов, приклеиваются к промпту.
 - Лента картинок, полноэкранный просмотр со слайдшоу, сравнение до/после постобработки.
 - Сцены (снимки настроек в файлах), 41 тема, звук окончания, свои горячие клавиши.
@@ -56,6 +57,7 @@ The app starts ComfyUI by itself, opens the studio in its own window and closes 
 - **LoRAs** with a per-LoRA layer curve: composition, face, details — separately.
 - **Fan:** one parameter at several values, a labeled sheet of images.
 - **Caption:** Qwen writes a prompt from an image or expands an idea.
+- **Writer:** short lines about a character (or two), light and camera — Qwen turns them into a long scene prompt and invents whatever you left empty.
 - **Styles:** a moodboard catalog glued to the prompt.
 - Image strip, full-screen viewer with slideshow, before/after post-processing compare.
 - Scenes (settings snapshots in files), 41 themes, a done sound, custom hotkeys.
